@@ -1,0 +1,14 @@
+# NAME: Antigravity
+# https://antigravity.google/docs/business/networking/
+# Core service and update endpoints. Cloud Code and Gemini API hosts are shared.
+DOMAIN-SUFFIX,antigravity.google
+DOMAIN,daily-cloudcode-pa.googleapis.com
+DOMAIN,cloudcode-pa.googleapis.com
+DOMAIN,aicode.googleapis.com
+DOMAIN,generativelanguage.googleapis.com
+DOMAIN,businessaicode.googleapis.com
+DOMAIN,businessaicode.us.rep.googleapis.com
+DOMAIN,businessaicode.eu.rep.googleapis.com
+DOMAIN,businessaicode.mtls.googleapis.com
+DOMAIN,antigravity-hub-auto-updater-974169037036.us-central1.run.app
+DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app

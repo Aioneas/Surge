@@ -134,6 +134,7 @@ HTTPS 文章跳转需启用重写、MITM 并信任 CA 证书。覆盖范围以�
 | `Apple News` | US / Proxies / 地区组 | 默认 US；远端 apple-news.list，Mac 包含 News/newsd 进程规则；apple-news-ads.list 优先拒绝 News 动态广告接口，无需 MITM |
 | `X` | Proxies / 地区组 | X / Twitter |
 | `Grok` | Proxies / 地区组 | 独立 Grok / xAI |
+| `Antigravity` | HK / Proxies / 地区组 | Google Antigravity 服务及更新 |
 | `OpenAI` | Proxies / 地区组 | — |
 | `Claude` | Proxies / 地区组 | 图标自托管 |
 | `DeepSeek` | Proxies / DIRECT / 地区组 | deepseek.com / API / 相关 CDN，图标自托管 |
