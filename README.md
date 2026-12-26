@@ -131,7 +131,6 @@ HTTPS 文章跳转需启用重写、MITM 并信任 CA 证书。覆盖范围以�
 | `Final` | Proxies / DIRECT | 兜底 |
 | `Google` | Proxies / 地区组 | — |
 | `Apple` | Proxies / DIRECT / 地区组 | — |
-| `BlockiOSUpdate` | REJECT | 订阅 ddgksf2013 的 iOS 更新规则，优先阻断匹配域名 |
 | `Apple Intelligence` | US / Proxies / 地区组 | 默认 US，订阅 ddgksf2013 的 Apple Intelligence 规则 |
 | `Apple News` | US / Proxies / 地区组 | 默认 US；远端 apple-news.list，Mac 包含 News/newsd 进程规则；apple-news-ads.list 优先拒绝 News 动态广告接口，无需 MITM |
 | `X` | Proxies / 地区组 | X / Twitter |
@@ -159,6 +158,7 @@ HTTPS 文章跳转需启用重写、MITM 并信任 CA 证书。覆盖范围以�
 | `NewYorkTimes` | SG / Proxies / HK / JP / TW / US / DIRECT | 默认 SG |
 | `Caixin` | SG / Proxies / HK / JP / TW / US / DIRECT | 默认 SG |
 | `Speedtest` | DIRECT / Proxies / 地区组 | — |
+| `BlockiOSUpdate` | REJECT / DIRECT | 默认 REJECT，更新时选 DIRECT。位于业务组末尾，更新规则优先匹配 |
 
 </details>
 
