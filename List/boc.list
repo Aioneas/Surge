@@ -1,0 +1,17 @@
+# NAME: 中国银行
+# https://apps.apple.com/cn/app/id399608199
+DOMAIN-SUFFIX,boc.cn
+DOMAIN-SUFFIX,bankofchina.com
+
+# IPv4 endpoint snapshot 2026-12-27. Recheck DNS and TLS before refreshing.
+# mbs.boc.cn
+IP-CIDR,36.102.224.144/32,no-resolve
+IP-CIDR,111.57.193.144/32,no-resolve
+# ebsnew.boc.cn
+IP-CIDR,36.102.224.215/32,no-resolve
+IP-CIDR,112.31.11.211/32,no-resolve
+# iisp.mbs.boc.cn
+IP-CIDR,36.35.8.81/32,no-resolve
+# openapi.boc.cn
+IP-CIDR,111.57.193.200/32,no-resolve
+IP-CIDR,223.244.91.83/32,no-resolve

@@ -1,0 +1,18 @@
+# NAME: 拼多多
+# https://apps.apple.com/cn/app/id1044283059
+DOMAIN-SUFFIX,pinduoduo.com
+DOMAIN-SUFFIX,pinduoduo.net
+DOMAIN-SUFFIX,yangkeduo.com
+DOMAIN-SUFFIX,pddpic.com
+DOMAIN-SUFFIX,pddcdn.com
+DOMAIN-SUFFIX,pddim.com
+DOMAIN-SUFFIX,pddugc.com
+
+# IPv4 endpoint snapshot 2026-12-27. Recheck DNS and TLS before refreshing.
+# api.pinduoduo.com
+IP-CIDR,49.51.78.195/32,no-resolve
+IP-CIDR,170.106.62.26/32,no-resolve
+# api.yangkeduo.com
+IP-CIDR,119.28.207.108/32,no-resolve
+IP-CIDR,119.28.207.245/32,no-resolve
+IP-CIDR,124.156.122.125/32,no-resolve

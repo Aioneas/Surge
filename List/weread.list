@@ -1,0 +1,9 @@
+# NAME: 微信读书
+# https://apps.apple.com/cn/app/id952059546
+DOMAIN-SUFFIX,weread.qq.com
+
+# IPv4 endpoint snapshot 2026-12-27. Recheck DNS and TLS before refreshing.
+# weread.qq.com
+IP-CIDR,43.159.233.235/32,no-resolve
+# i.weread.qq.com
+IP-CIDR,43.159.234.125/32,no-resolve

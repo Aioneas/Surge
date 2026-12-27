@@ -1,0 +1,23 @@
+# NAME: 掌上生活
+# https://apps.apple.com/cn/app/id398453262
+DOMAIN-SUFFIX,cc.cmbchina.com
+DOMAIN-SUFFIX,xyk.cmbchina.com
+DOMAIN-SUFFIX,bcs.cmbchina.com
+DOMAIN-SUFFIX,ccd.cmbchina.com
+DOMAIN-SUFFIX,cc.cmbimg.com
+DOMAIN-SUFFIX,cc.cmbimg.cn
+DOMAIN-SUFFIX,8008205555.com
+DOMAIN-SUFFIX,8008205555.cn
+DOMAIN,notifycc.paas.cmbchina.com
+DOMAIN,primarybizcc.paas.cmbchina.com
+DOMAIN,edge-mbase-dmz.paas.cmbchina.com
+DOMAIN,alkaid-infra-sh.paas.cmbchina.com
+DOMAIN,alkaid-infra-sz.paas.cmbchina.com
+
+# IPv4 endpoint snapshot 2026-12-27. Recheck DNS and TLS before refreshing.
+# cc.cmbchina.com
+IP-CIDR,58.33.159.53/32,no-resolve
+# xyk.cmbchina.com
+IP-CIDR,58.33.159.65/32,no-resolve
+# primarybizcc.paas.cmbchina.com
+IP-CIDR,58.250.105.22/32,no-resolve

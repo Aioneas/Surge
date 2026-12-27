@@ -1,0 +1,7 @@
+# NAME: 看理想
+# https://apps.apple.com/cn/app/id1342118033
+DOMAIN-SUFFIX,vistopia.com.cn
+
+# IPv4 endpoint snapshot 2026-12-27. Recheck DNS and TLS before refreshing.
+# m.vistopia.com.cn
+IP-CIDR,39.96.105.81/32,no-resolve

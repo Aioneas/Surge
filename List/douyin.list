@@ -1,0 +1,38 @@
+# NAME: 抖音
+# https://apps.apple.com/cn/app/id1142110895
+DOMAIN-SUFFIX,douyin.com
+DOMAIN-SUFFIX,douyincdn.com
+DOMAIN-SUFFIX,douyinpic.com
+DOMAIN-SUFFIX,douyinstatic.com
+DOMAIN-SUFFIX,douyinvod.com
+DOMAIN-SUFFIX,douyinhanyu.com
+DOMAIN-SUFFIX,douyinfe.com
+DOMAIN-SUFFIX,douyinliving.com
+DOMAIN-SUFFIX,douyinact.com
+DOMAIN-SUFFIX,douyinact.net
+DOMAIN-SUFFIX,douyinec.com
+DOMAIN-SUFFIX,douyinpay.com
+DOMAIN-SUFFIX,open-douyin.com
+DOMAIN-SUFFIX,idouyinliving.com
+DOMAIN-SUFFIX,idouyinpic.com
+DOMAIN-SUFFIX,idouyinstatic.com
+DOMAIN-SUFFIX,idouyinvod.com
+DOMAIN-SUFFIX,iesdouyin.com
+DOMAIN-SUFFIX,iesdouyin.net
+DOMAIN-SUFFIX,amemv.com
+DOMAIN-SUFFIX,amemv.net
+DOMAIN-SUFFIX,amemv.cn
+DOMAIN-SUFFIX,awemeughun.com
+DOMAIN-SUFFIX,awemeuglang.com
+DOMAIN-SUFFIX,awemeugsoul.com
+DOMAIN-SUFFIX,awemeugwave.com
+DOMAIN,aweme.snssdk.com
+DOMAIN,aweme-aigc.zijieapi.com
+DOMAIN,p3-aweme-im-img.byteimg.com
+DOMAIN,lf26-effect-aweme.byteeffecttos.com
+DOMAIN,lf9-effect-aweme.byteeffecttos.com
+
+# IPv4 endpoint snapshot 2026-12-27. Recheck DNS and TLS before refreshing.
+# frontier100-aweme.amemv.com
+IP-CIDR,101.126.58.205/32,no-resolve
+IP-CIDR,121.30.176.85/32,no-resolve

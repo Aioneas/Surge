@@ -1,0 +1,32 @@
+# NAME: 支付宝
+# https://apps.apple.com/cn/app/id333206289
+DOMAIN-SUFFIX,alipay.com
+DOMAIN-SUFFIX,alipay.cn
+DOMAIN-SUFFIX,alipay.com.cn
+DOMAIN-SUFFIX,alipaydns.com
+DOMAIN-SUFFIX,alipayobjects.com
+DOMAIN-SUFFIX,alipaylog.com
+DOMAIN-SUFFIX,alipay-eco.com
+DOMAIN-SUFFIX,alipayplus.com
+
+# IPv4 endpoint snapshot 2026-12-27. Recheck DNS and TLS before refreshing.
+# mobilegw.alipay.com
+IP-CIDR,205.204.122.81/32,no-resolve
+# mgw.alipay.com
+IP-CIDR,110.75.255.192/32,no-resolve
+IP-CIDR,110.75.255.199/32,no-resolve
+IP-CIDR,119.42.231.54/32,no-resolve
+IP-CIDR,203.209.230.34/32,no-resolve
+IP-CIDR,203.209.230.36/32,no-resolve
+IP-CIDR,203.209.243.228/32,no-resolve
+# mapi.alipay.com
+IP-CIDR,110.75.231.40/32,no-resolve
+IP-CIDR,110.75.236.40/32,no-resolve
+IP-CIDR,110.75.244.17/32,no-resolve
+IP-CIDR,110.75.244.40/32,no-resolve
+IP-CIDR,110.76.18.40/32,no-resolve
+# openapi.alipay.com
+IP-CIDR,110.75.231.202/32,no-resolve
+IP-CIDR,110.75.236.202/32,no-resolve
+IP-CIDR,110.75.244.202/32,no-resolve
+IP-CIDR,110.76.18.202/32,no-resolve

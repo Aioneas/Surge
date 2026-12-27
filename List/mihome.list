@@ -1,0 +1,20 @@
+# NAME: 米家
+# https://apps.apple.com/cn/app/id957323480
+DOMAIN-SUFFIX,io.mi.com
+DOMAIN-SUFFIX,home.mi.com
+DOMAIN-SUFFIX,mijia.tech
+DOMAIN-SUFFIX,miot-spec.org
+DOMAIN-SUFFIX,mijia.mi.com
+
+# IPv4 endpoint snapshot 2026-12-27. Recheck DNS and TLS before refreshing.
+# api.io.mi.com
+IP-CIDR,39.102.218.130/32,no-resolve
+IP-CIDR,120.92.65.5/32,no-resolve
+IP-CIDR,124.251.58.87/32,no-resolve
+# ha.api.io.mi.com
+IP-CIDR,39.101.90.185/32,no-resolve
+IP-CIDR,120.92.65.104/32,no-resolve
+IP-CIDR,124.251.34.198/32,no-resolve
+# home.mi.com
+IP-CIDR,8.219.81.245/32,no-resolve
+IP-CIDR,47.237.31.234/32,no-resolve

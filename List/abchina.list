@@ -1,0 +1,15 @@
+# NAME: 中国农业银行
+# https://apps.apple.com/cn/app/id515651240
+DOMAIN-SUFFIX,abchina.com
+DOMAIN-SUFFIX,abchina.com.cn
+DOMAIN-SUFFIX,95599.cn
+
+# IPv4 endpoint snapshot 2026-12-27. Recheck DNS and TLS before refreshing.
+# mobilepaas.abchina.com.cn
+IP-CIDR,112.65.149.68/32,no-resolve
+IP-CIDR,124.74.251.68/32,no-resolve
+# msmp.abchina.com.cn
+IP-CIDR,219.142.61.81/32,no-resolve
+# imc.abchina.com.cn
+IP-CIDR,219.142.79.211/32,no-resolve
+IP-CIDR,223.69.149.29/32,no-resolve

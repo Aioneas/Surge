@@ -1,0 +1,16 @@
+# NAME: 小红书
+# https://apps.apple.com/cn/app/id741292507
+DOMAIN-SUFFIX,xiaohongshu.com
+DOMAIN-SUFFIX,xhscdn.com
+DOMAIN-SUFFIX,xhscdn.net
+DOMAIN-SUFFIX,xhslink.com
+DOMAIN-SUFFIX,xhsrcdn.com
+DOMAIN-SUFFIX,redelight.cn
+DOMAIN-SUFFIX,rednote.com
+DOMAIN-SUFFIX,rednotecdn.com
+DOMAIN-SUFFIX,rnote.com
+
+# IPv4 endpoint snapshot 2026-12-27. Recheck DNS and TLS before refreshing.
+# search.xiaohongshu.com
+IP-CIDR,8.217.248.128/32,no-resolve
+IP-CIDR,47.76.59.254/32,no-resolve

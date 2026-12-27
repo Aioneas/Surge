@@ -1,0 +1,35 @@
+# NAME: QQ
+# https://apps.apple.com/cn/app/id444934666
+DOMAIN-SUFFIX,im.qq.com
+DOMAIN-SUFFIX,imqq.com
+DOMAIN-SUFFIX,idqqimg.com
+DOMAIN-SUFFIX,qzone.com
+DOMAIN-SUFFIX,qzone.qq.com
+DOMAIN-SUFFIX,qzonestyle.gtimg.cn
+DOMAIN-SUFFIX,qzs.qq.com
+DOMAIN-SUFFIX,3g.qq.com
+DOMAIN-SUFFIX,qqweb.qq.com
+DOMAIN-SUFFIX,web.qq.com
+DOMAIN-SUFFIX,qun.qq.com
+DOMAIN-SUFFIX,tim.qq.com
+DOMAIN-SUFFIX,qqvip.qq.com
+DOMAIN-SUFFIX,vip.qq.com
+DOMAIN-SUFFIX,connect.qq.com
+DOMAIN-SUFFIX,openmobile.qq.com
+DOMAIN-SUFFIX,ptlogin2.qq.com
+DOMAIN-SUFFIX,q.qlogo.cn
+DOMAIN-SUFFIX,photo.qq.com
+DOMAIN-SUFFIX,photo.store.qq.com
+DOMAIN-SUFFIX,gxh.qq.com
+DOMAIN-SUFFIX,ark.qq.com
+DOMAIN-SUFFIX,htdata.qq.com
+DOMAIN-SUFFIX,aq.qq.com
+DOMAIN,qq.com
+DOMAIN,www.qq.com
+DOMAIN,sqimg.qq.com
+DOMAIN,iosqqdata.ab.qq.com
+
+# IPv4 endpoint snapshot 2026-12-27. Recheck DNS and TLS before refreshing.
+# configsvr.msf.3g.qq.com
+IP-CIDR,43.135.106.117/32,no-resolve
+IP-CIDR,43.135.106.184/32,no-resolve
