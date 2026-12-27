@@ -1,0 +1,38 @@
+# NAME: Facebook
+# https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/classical/facebook.yaml
+# https://github.com/blackmatrix7/ios_rule_script/blob/master/rule/Surge/Facebook/Facebook.list
+# Facebook, login, messaging, links and media. Match Muse before shared Meta domains.
+DOMAIN-SUFFIX,facebook.com
+DOMAIN-SUFFIX,facebook.net
+DOMAIN-SUFFIX,facebook.org
+DOMAIN-SUFFIX,facebookmail.com
+DOMAIN-SUFFIX,facebookconnect.com
+DOMAIN-SUFFIX,facebookads.com
+DOMAIN-SUFFIX,facebookpay.com
+DOMAIN-SUFFIX,facebooklive.com
+DOMAIN-SUFFIX,facebookbrand.com
+DOMAIN-SUFFIX,facebookbrand.net
+DOMAIN-SUFFIX,aboutfacebook.com
+DOMAIN-SUFFIX,fb.com
+DOMAIN-SUFFIX,fb.me
+DOMAIN-SUFFIX,fb.gg
+DOMAIN-SUFFIX,fb.watch
+DOMAIN-SUFFIX,fbwat.ch
+DOMAIN-SUFFIX,fburl.com
+DOMAIN-SUFFIX,fbcdn.com
+DOMAIN-SUFFIX,fbcdn.net
+DOMAIN-SUFFIX,fbsbx.com
+DOMAIN-SUFFIX,fbsbx.net
+DOMAIN-SUFFIX,fbcdn-a.akamaihd.net
+DOMAIN-SUFFIX,fbstatic-a.akamaihd.net
+DOMAIN-SUFFIX,fbexternal-a.akamaihd.net
+DOMAIN-SUFFIX,messenger.com
+DOMAIN-SUFFIX,m.me
+DOMAIN-SUFFIX,accountkit.com
+DOMAIN-SUFFIX,atdmt.com
+DOMAIN-SUFFIX,atdmt2.com
+DOMAIN-SUFFIX,meta.com
+DOMAIN-KEYWORD,facebook
+DOMAIN-KEYWORD,fbcdn
+PROCESS-NAME,Facebook
+PROCESS-NAME,Messenger

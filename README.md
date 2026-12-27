@@ -134,6 +134,8 @@ HTTPS 文章跳转需启用重写、MITM 并信任 CA 证书。覆盖范围以�
 | `Apple Intelligence` | US / Proxies / 地区组 | 默认 US，订阅 ddgksf2013 的 Apple Intelligence 规则 |
 | `Apple News` | US / Proxies / 地区组 | 默认 US；远端 apple-news.list，Mac 包含 News/newsd 进程规则；apple-news-ads.list 优先拒绝 News 动态广告接口，无需 MITM |
 | `X` | Proxies / 地区组 | X / Twitter |
+| `Muse` | Proxies / 地区组 | Meta 的 Muse 与共享 AI 服务，优先匹配 `muse.list` |
+| `Facebook` | Proxies / 地区组 | Facebook、登录、消息和共享 CDN，使用 `facebook.list` |
 | `Grok` | Proxies / 地区组 | 独立 Grok / xAI |
 | `Antigravity` | HK / Proxies / 地区组 | Google Antigravity 服务及更新 |
 | `OpenAI` | Proxies / 地区组 | — |
