@@ -1,17 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144">
-<defs><linearGradient id="g" x1="0%" y1="0%" x2="26%" y2="100%"><stop offset="0%" stop-color="#313a50"/><stop offset="50%" stop-color="#111522"/><stop offset="100%" stop-color="#070914"/></linearGradient><linearGradient id="y" x1="0%" y1="0%" x2="26%" y2="100%"><stop offset="0%" stop-color="#ffe069"/><stop offset="100%" stop-color="#ffa600"/></linearGradient><linearGradient id="w" x1="0%" y1="0%" x2="26%" y2="100%"><stop offset="0%" stop-color="#e2eafb"/><stop offset="50%" stop-color="#ffffff"/><stop offset="100%" stop-color="#ffffff"/></linearGradient><linearGradient id="red" x1="0%" y1="0%" x2="26%" y2="100%"><stop offset="0%" stop-color="#ff5052"/><stop offset="50%" stop-color="#ff174a"/><stop offset="100%" stop-color="#e90832"/></linearGradient></defs>
-<path d="M72 6 C47 6 33 25 32 55 C30 58 29 62 29 66 Q13 92 16 108 Q18 115 30 101 Q35 133 72 133 Q109 133 114 101 Q126 115 128 108 Q131 92 115 66 Q115 59 112 55 C111 25 97 6 72 6Z" fill="url(#g)" stroke="#f4f8ff" stroke-width="6.5" stroke-linejoin="round"/>
-<ellipse cx="51" cy="128" rx="24" ry="9" fill="url(#y)" />
+<defs><linearGradient id="g" x1="0%" y1="0%" x2="26%" y2="100%"><stop offset="0%" stop-color="#262931"/><stop offset="50%" stop-color="#07080b"/><stop offset="100%" stop-color="#0d0d13"/></linearGradient><linearGradient id="gold" x1="0%" y1="0%" x2="26%" y2="100%"><stop offset="0%" stop-color="#ffe46e"/><stop offset="100%" stop-color="#ffa800"/></linearGradient><linearGradient id="w" x1="0%" y1="0%" x2="26%" y2="100%"><stop offset="0%" stop-color="#dae0e6"/><stop offset="50%" stop-color="#ffffff"/><stop offset="100%" stop-color="#f8f8fa"/></linearGradient><linearGradient id="red" x1="0%" y1="0%" x2="26%" y2="100%"><stop offset="0%" stop-color="#ff4757"/><stop offset="50%" stop-color="#f1002d"/><stop offset="100%" stop-color="#d50032"/></linearGradient></defs>
+<path d="M72 6 C43 6 32 30 31 62 Q26 67 26 73 Q16 92 17 111 Q18 119 32 101 Q36 133 72 134 Q108 133 112 101 Q126 119 127 111 Q128 92 118 73 Q118 67 113 62 C112 30 101 6 72 6Z" fill="url(#g)" stroke="#ebf0f9" stroke-width="5.5" stroke-linejoin="round"/>
+<path d="M74 131Q59 117 45 126Q20 138 44 138H67Q74 138 74 131Z" fill="url(#gold)" />
 <g transform="translate(144 0) scale(-1 1)">
-<ellipse cx="51" cy="128" rx="24" ry="9" fill="url(#y)" />
+<path d="M74 131Q59 117 45 126Q20 138 44 138H67Q74 138 74 131Z" fill="url(#gold)" />
 </g>
-<path d="M72 6 C47 6 33 25 32 55 C30 58 29 62 29 66 Q13 92 16 108 Q18 115 30 101 Q35 133 72 133 Q109 133 114 101 Q126 115 128 108 Q131 92 115 66 Q115 59 112 55 C111 25 97 6 72 6Z" fill="url(#g)" />
-<ellipse cx="72" cy="88" rx="35.7" ry="40.5" fill="url(#w)" />
-<ellipse cx="60" cy="34" rx="8" ry="11.8" fill="#ffffff" />
-<ellipse cx="84" cy="34" rx="8" ry="11.8" fill="#ffffff" />
-<ellipse cx="62.5" cy="35" rx="3.75" ry="6" fill="#121829" />
-<path d="M79.5 36 Q84 28 88.5 36" fill="none" stroke="#111827" stroke-width="3.3" stroke-linecap="round"/>
-<path d="M48 51 Q72 40 96 51 C97 55 80 61 72 61 C64 61 47 55 48 51Z" fill="url(#y)" />
-<path d="M45 72 L63 74 L60 99 Q60 102 57 102 L44 100 Q41 100 42 96Z" fill="url(#red)" />
-<path d="M30 57 Q71 70 114 57 Q119 65 118 73 Q76 88 26 73 Q25 65 30 57Z" fill="url(#red)" />
+<path d="M72 6 C43 6 32 30 31 62 Q26 67 26 73 Q16 92 17 111 Q18 119 32 101 Q36 133 72 134 Q108 133 112 101 Q126 119 127 111 Q128 92 118 73 Q118 67 113 62 C112 30 101 6 72 6Z" fill="url(#g)" />
+<ellipse cx="72" cy="96" rx="33.7" ry="33" fill="url(#w)" />
+<ellipse cx="61.2" cy="33.7" rx="7.4" ry="10.7" fill="#ffffff" />
+<g transform="translate(144 0) scale(-1 1)">
+<ellipse cx="61.2" cy="33.7" rx="7.4" ry="10.7" fill="#ffffff" />
+</g>
+<ellipse cx="63.6" cy="34.7" rx="3.3" ry="5.6" fill="#11121b" />
+<path d="M78.8 35.2Q83 29.8 87.2 35.2" fill="none" stroke="#101218" stroke-width="3.1" stroke-linecap="round"/>
+<path d="M47.6 51Q72 42 96.4 51C95 55.4 80 60 72 60C64 60 49 55.4 47.6 51Z" fill="url(#gold)" />
+<path d="M46 71 L64 72 L64 99 Q64 102 61 102 H49 Q46 102 46 99Z" fill="url(#red)" />
+<path d="M30 59 Q72 67 114 59 L120 74 Q77 83 24 74Z" fill="url(#red)" />
 </svg>

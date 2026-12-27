@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144">
-<defs><linearGradient id="g" x1="0%" y1="0%" x2="26%" y2="100%"><stop offset="0%" stop-color="#54d6ba"/><stop offset="50%" stop-color="#12b49e"/><stop offset="100%" stop-color="#039083"/></linearGradient></defs>
-<path d="M44 11A67 67 0 1 0 100 11V28A52 52 0 1 1 44 28Z" fill="url(#g)" />
-<path d="M65 5H79V44H65Z M48 10L60 6V49H69V69H56Q48 69 48 61Z M96 10L84 6V49H75V69H88Q96 69 96 61Z M48 73Q49 76 57 76H69V97H64V132H80V97H75V76H87Q95 76 96 73V89Q96 97 88 97H56Q48 97 48 89Z" fill="url(#g)" />
+<defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="65" y1="4" x2="110" y2="138"><stop offset="0" stop-color="#319b9b"/><stop offset="0.5" stop-color="#33b4a4"/><stop offset="1" stop-color="#49cfa7"/></linearGradient></defs>
+<path d="M46 10A67 67 0 1 0 98 10V27A52 52 0 1 1 46 27Z" fill="url(#g)" />
+<path d="M65 5H79V44H65Z M50 8L58 6V48H65Q70 48 70 54V71H56Q50 71 50 65Z M94 8L86 6V48H79Q74 48 74 54V71H88Q94 71 94 65Z M50 73Q51 75 56 75H70V96H65V130H79V96H74V75H88Q93 75 94 73V90Q94 96 88 96H56Q50 96 50 90Z" fill="url(#g)" />
 </svg>

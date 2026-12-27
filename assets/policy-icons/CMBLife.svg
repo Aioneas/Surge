@@ -1,14 +1,48 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144">
-<defs><linearGradient id="g" x1="0%" y1="0%" x2="26%" y2="100%"><stop offset="0%" stop-color="#ff744d"/><stop offset="50%" stop-color="#ff454d"/><stop offset="100%" stop-color="#f10c46"/></linearGradient></defs>
-<g fill="none" stroke="url(#g)" stroke-linejoin="round" stroke-linecap="round" stroke-width="8">
-<path transform="rotate(0 72 72)" d="M67 47 C59 28 77 2 89 10 C104 20 85 38 77 46 Q70 51 67 47Z" stroke="#ff6742"/>
-<path transform="rotate(45 72 72)" d="M67 47 C59 28 77 2 89 10 C104 20 85 38 77 46 Q70 51 67 47Z" stroke="#ff6145"/>
-<path transform="rotate(90 72 72)" d="M67 47 C59 28 77 2 89 10 C104 20 85 38 77 46 Q70 51 67 47Z" stroke="#ff4247"/>
-<path transform="rotate(135 72 72)" d="M67 47 C59 28 77 2 89 10 C104 20 85 38 77 46 Q70 51 67 47Z" stroke="#ff2948"/>
-<path transform="rotate(180 72 72)" d="M67 47 C59 28 77 2 89 10 C104 20 85 38 77 46 Q70 51 67 47Z" stroke="#f91749"/>
-<path transform="rotate(225 72 72)" d="M67 47 C59 28 77 2 89 10 C104 20 85 38 77 46 Q70 51 67 47Z" stroke="#f91d4f"/>
-<path transform="rotate(270 72 72)" d="M67 47 C59 28 77 2 89 10 C104 20 85 38 77 46 Q70 51 67 47Z" stroke="#ff344e"/>
-<path transform="rotate(315 72 72)" d="M67 47 C59 28 77 2 89 10 C104 20 85 38 77 46 Q70 51 67 47Z" stroke="#ff514a"/>
+<defs><linearGradient id="g" x1="0%" y1="0%" x2="26%" y2="100%"><stop offset="0%" stop-color="#ff6248"/><stop offset="50%" stop-color="#ff3745"/><stop offset="100%" stop-color="#fa1c40"/></linearGradient></defs>
+<g transform="translate(-5 -3)">
+<g transform="rotate(12 72 72)">
+<g transform="translate(72 72) scale(1.02 0.89)">
+<path d="M-6 -23C-12 -42 -12 -64 0 -64C15 -64 11 -38 4 -23C5 -35 6 -54 0 -54C-6 -54 -5 -35 -6 -23Z" fill="url(#g)" />
 </g>
-<path d="M84 85C81 89 75 91 70 91C58 91 51 82 52 71C53 59 63 51 75 52C90 53 97 70 88 77Q83 81 79 76L82 64M80 67C77 61 69 63 66 69C62 78 74 83 79 74" fill="none" stroke="url(#g)" stroke-width="6.5" stroke-linecap="round"/>
+</g>
+<g transform="rotate(47 72 72)">
+<g transform="translate(72 72) scale(1.13 1.15)">
+<path d="M-6 -23C-12 -42 -12 -64 0 -64C15 -64 11 -38 4 -23C5 -35 6 -54 0 -54C-6 -54 -5 -35 -6 -23Z" fill="url(#g)" />
+</g>
+</g>
+<g transform="rotate(85 72 72)">
+<g transform="translate(72 72) scale(1.19 1.16)">
+<path d="M-6 -23C-12 -42 -12 -64 0 -64C15 -64 11 -38 4 -23C5 -35 6 -54 0 -54C-6 -54 -5 -35 -6 -23Z" fill="url(#g)" />
+</g>
+</g>
+<g transform="rotate(135 72 72)">
+<g transform="translate(72 72) scale(1.19 1.09)">
+<path d="M-6 -23C-12 -42 -12 -64 0 -64C15 -64 11 -38 4 -23C5 -35 6 -54 0 -54C-6 -54 -5 -35 -6 -23Z" fill="url(#g)" />
+</g>
+</g>
+<g transform="rotate(190 72 72)">
+<g transform="translate(72 72) scale(1.1 1.13)">
+<path d="M-6 -23C-12 -42 -12 -64 0 -64C15 -64 11 -38 4 -23C5 -35 6 -54 0 -54C-6 -54 -5 -35 -6 -23Z" fill="url(#g)" />
+</g>
+</g>
+<g transform="rotate(225 72 72)">
+<g transform="translate(72 72) scale(1 0.99)">
+<path d="M-6 -23C-12 -42 -12 -64 0 -64C15 -64 11 -38 4 -23C5 -35 6 -54 0 -54C-6 -54 -5 -35 -6 -23Z" fill="url(#g)" />
+</g>
+</g>
+<g transform="rotate(263 72 72)">
+<g transform="translate(72 72) scale(1 0.87)">
+<path d="M-6 -23C-12 -42 -12 -64 0 -64C15 -64 11 -38 4 -23C5 -35 6 -54 0 -54C-6 -54 -5 -35 -6 -23Z" fill="url(#g)" />
+</g>
+</g>
+<g transform="rotate(314 72 72)">
+<g transform="translate(72 72) scale(1 0.89)">
+<path d="M-6 -23C-12 -42 -12 -64 0 -64C15 -64 11 -38 4 -23C5 -35 6 -54 0 -54C-6 -54 -5 -35 -6 -23Z" fill="url(#g)" />
+</g>
+</g>
+<g transform="rotate(-14 72 72)">
+<path d="M83 88C79 91 74 92 68 92C57 92 50 84 51 72C52 59 63 51 76 51C91 51 97 66 88 77Q82 83 78 77L83 64M81 67C78 61 69 63 65 70C61 80 74 84 79 74" fill="none" stroke="url(#g)" stroke-width="6.3" stroke-linecap="round"/>
+</g>
+</g>
 </svg>
