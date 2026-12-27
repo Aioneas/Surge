@@ -116,6 +116,12 @@
 
 HTTPS 文章跳转需启用重写、MITM 并信任 CA 证书。覆盖范围以模块中的 URL 规则为准。
 
+## 测速和 DNS
+
+两个模板用小米的 `https://connect.rom.miui.com/generate_204` 检测直连，代理仍测 Google。应用规则优先，随后按大陆域名、IP 和本地 GeoIP 数据匹配直连，最后交给 `Final`。IP 规则使用 `no-resolve`，避免为判断归属额外解析域名。
+
+模板将 DNS 请求交给 Cloudflare 和 Google 的 DoH，并为 DNS 协议指定 `US`。使用前请确认该组有可连接的节点。局域网主机保留原来的系统解析例外。iOS 首次载入 [大陆域名库](https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/direct.txt) 时请打开 Surge 主应用完成索引，再检查它和 [大陆 IP 库](https://ruleset.skk.moe/List/ip/china_ip.conf) 的资源状态。
+
 <a id="policy-groups"></a>
 ## 策略组
 
