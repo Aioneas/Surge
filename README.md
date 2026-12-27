@@ -120,7 +120,11 @@ HTTPS 文章跳转需启用重写、MITM 并信任 CA 证书。覆盖范围以�
 
 两个模板用小米的 `https://connect.rom.miui.com/generate_204` 检测直连，代理仍测 Google。应用规则优先，随后按大陆域名、IP 和本地 GeoIP 数据匹配直连，最后交给 `Final`。IP 规则使用 `no-resolve`，避免为判断归属额外解析域名。
 
-模板将 DNS 请求交给 Cloudflare 和 Google 的 DoH，并为 DNS 协议指定 `US`。使用前请确认该组有可连接的节点。局域网主机保留原来的系统解析例外。iOS 首次载入 [大陆域名库](https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/direct.txt) 时请打开 Surge 主应用完成索引，再检查它和 [大陆 IP 库](https://ruleset.skk.moe/List/ip/china_ip.conf) 的资源状态。
+`[Host]` 按顺序复用应用规则集。QQ、微信、哔哩哔哩、支付宝等国内应用使用阿里和腾讯的加密 DNS。已指定海外解析的服务优先于大陆域名库，避免把 Google、Microsoft 等服务的国内域名交给国内 DNS。其余命中大陆域名库的查询也使用国内 DoH。未匹配的公网域名继续使用 Cloudflare 和 Google 的 DoH。局域网主机保留原有的系统解析例外。
+
+`[Rule]` 只为 `223.5.5.5` 和 `1.12.12.12` 的 DoH 请求指定直连，其他 DNS 流量沿用 `US`。请确认该组有可用节点。如果所连网络拦截国内 DoH，请按需在两条直连规则前设置特定网络的出口。公开模板不包含个人 Wi-Fi 名称。
+
+iOS 首次载入 [大陆域名库](https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/direct.txt) 时请打开 Surge 主应用完成索引，再检查它和 [大陆 IP 库](https://ruleset.skk.moe/List/ip/china_ip.conf) 的资源状态。
 
 <a id="policy-groups"></a>
 ## 策略组
