@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144">
+<defs><linearGradient id="g" x1="0%" y1="0%" x2="26%" y2="100%"><stop offset="0%" stop-color="#ff9826"/><stop offset="50%" stop-color="#ff6406"/><stop offset="100%" stop-color="#ff4117"/></linearGradient><linearGradient id="leaf" x1="0%" y1="0%" x2="26%" y2="100%"><stop offset="0%" stop-color="#86d53b"/><stop offset="100%" stop-color="#20b45d"/></linearGradient></defs>
+<path d="M65 40 Q51 28 35 31 Q39 17 58 21 Q63 23 68 32 Q64 18 70 10 L79 13 Q73 24 75 37Z" fill="url(#leaf)" />
+<path d="M88 9H115V47L101.5 37L88 47Z" fill="#ff6612" />
+<path d="M11 106 C11 70 38 46 72 46 C106 46 133 70 133 106 Q133 126 112 126 H32 Q11 126 11 106Z" fill="url(#g)" />
+<g transform="rotate(-82 72 106)">
+<path d="M65.4 68.8C65.4 60.4 78.6 60.4 78.6 68.8Q78.6 75 72 85Q65.4 75 65.4 68.8Z" fill="#ffffff" />
+</g>
+<g transform="rotate(-41 72 106)">
+<path d="M65.4 68.8C65.4 60.4 78.6 60.4 78.6 68.8Q78.6 75 72 85Q65.4 75 65.4 68.8Z" fill="#ffffff" />
+</g>
+<g transform="rotate(0 72 106)">
+<path d="M65.4 68.8C65.4 60.4 78.6 60.4 78.6 68.8Q78.6 75 72 85Q65.4 75 65.4 68.8Z" fill="#ffffff" />
+</g>
+<g transform="rotate(41 72 106)">
+<path d="M65.4 68.8C65.4 60.4 78.6 60.4 78.6 68.8Q78.6 75 72 85Q65.4 75 65.4 68.8Z" fill="#ffffff" />
+</g>
+<g transform="rotate(82 72 106)">
+<path d="M65.4 68.8C65.4 60.4 78.6 60.4 78.6 68.8Q78.6 75 72 85Q65.4 75 65.4 68.8Z" fill="#ffffff" />
+</g>
+</svg>

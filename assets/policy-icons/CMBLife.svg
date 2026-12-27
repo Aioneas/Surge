@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144">
+<defs><linearGradient id="g" x1="0%" y1="0%" x2="26%" y2="100%"><stop offset="0%" stop-color="#ff744d"/><stop offset="50%" stop-color="#ff454d"/><stop offset="100%" stop-color="#f10c46"/></linearGradient></defs>
+<g fill="none" stroke="url(#g)" stroke-linejoin="round" stroke-linecap="round" stroke-width="8">
+<path transform="rotate(0 72 72)" d="M67 47 C59 28 77 2 89 10 C104 20 85 38 77 46 Q70 51 67 47Z" stroke="#ff6742"/>
+<path transform="rotate(45 72 72)" d="M67 47 C59 28 77 2 89 10 C104 20 85 38 77 46 Q70 51 67 47Z" stroke="#ff6145"/>
+<path transform="rotate(90 72 72)" d="M67 47 C59 28 77 2 89 10 C104 20 85 38 77 46 Q70 51 67 47Z" stroke="#ff4247"/>
+<path transform="rotate(135 72 72)" d="M67 47 C59 28 77 2 89 10 C104 20 85 38 77 46 Q70 51 67 47Z" stroke="#ff2948"/>
+<path transform="rotate(180 72 72)" d="M67 47 C59 28 77 2 89 10 C104 20 85 38 77 46 Q70 51 67 47Z" stroke="#f91749"/>
+<path transform="rotate(225 72 72)" d="M67 47 C59 28 77 2 89 10 C104 20 85 38 77 46 Q70 51 67 47Z" stroke="#f91d4f"/>
+<path transform="rotate(270 72 72)" d="M67 47 C59 28 77 2 89 10 C104 20 85 38 77 46 Q70 51 67 47Z" stroke="#ff344e"/>
+<path transform="rotate(315 72 72)" d="M67 47 C59 28 77 2 89 10 C104 20 85 38 77 46 Q70 51 67 47Z" stroke="#ff514a"/>
+</g>
+<path d="M84 85C81 89 75 91 70 91C58 91 51 82 52 71C53 59 63 51 75 52C90 53 97 70 88 77Q83 81 79 76L82 64M80 67C77 61 69 63 66 69C62 78 74 83 79 74" fill="none" stroke="url(#g)" stroke-width="6.5" stroke-linecap="round"/>
+</svg>

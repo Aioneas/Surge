@@ -155,18 +155,18 @@ HTTPS 文章跳转需启用重写、MITM 并信任 CA 证书。覆盖范围以�
 | `PayPal` | Proxies / DIRECT / 地区组 | — |
 | `Link` | PayPal / Proxies / DIRECT / 地区组 | Stripe Link，默认跟随 PayPal |
 | `WeChat` | DIRECT / HK / Proxies / 地区组 | 默认 DIRECT |
-| `QQ` | DIRECT / HK / Proxies / 地区组 | [qq.list](./List/qq.list) · [图标](https://apps.apple.com/cn/app/id444934666) |
-| `拼多多` | DIRECT / HK / Proxies / 地区组 | [pinduoduo.list](./List/pinduoduo.list) · [图标](https://apps.apple.com/cn/app/id1044283059) |
-| `番茄小说` | DIRECT / HK / Proxies / 地区组 | [fanqie.list](./List/fanqie.list) · [图标](https://apps.apple.com/cn/app/id1468454200) |
-| `小红书` | DIRECT / HK / Proxies / 地区组 | [xiaohongshu.list](./List/xiaohongshu.list) · [图标](https://apps.apple.com/cn/app/id741292507) |
-| `看理想` | DIRECT / HK / Proxies / 地区组 | [vistopia.list](./List/vistopia.list) · [图标](https://apps.apple.com/cn/app/id1342118033) |
-| `抖音` | DIRECT / HK / Proxies / 地区组 | [douyin.list](./List/douyin.list) · [图标](https://apps.apple.com/cn/app/id1142110895) |
-| `支付宝` | DIRECT / HK / Proxies / 地区组 | [alipay.list](./List/alipay.list) · [图标](https://apps.apple.com/cn/app/id333206289) |
-| `米家` | DIRECT / HK / Proxies / 地区组 | [mihome.list](./List/mihome.list) · [图标](https://apps.apple.com/cn/app/id957323480) |
-| `微信读书` | DIRECT / HK / Proxies / 地区组 | [weread.list](./List/weread.list) · [图标](https://apps.apple.com/cn/app/id952059546) |
-| `中国银行` | DIRECT / HK / Proxies / 地区组 | [boc.list](./List/boc.list) · [图标](https://apps.apple.com/cn/app/id399608199) |
-| `中国农业银行` | DIRECT / HK / Proxies / 地区组 | [abchina.list](./List/abchina.list) · [图标](https://apps.apple.com/cn/app/id515651240) |
-| `掌上生活` | DIRECT / HK / Proxies / 地区组 | [cmblife.list](./List/cmblife.list) · [图标](https://apps.apple.com/cn/app/id398453262) |
+| `QQ` | DIRECT / HK / Proxies / 地区组 | [qq.list](./List/qq.list) · [图标](./Icon/QQ.png) |
+| `拼多多` | DIRECT / HK / Proxies / 地区组 | [pinduoduo.list](./List/pinduoduo.list) · [图标](./Icon/Pinduoduo.png) |
+| `番茄小说` | DIRECT / HK / Proxies / 地区组 | [fanqie.list](./List/fanqie.list) · [图标](./Icon/Fanqie.png) |
+| `小红书` | DIRECT / HK / Proxies / 地区组 | [xiaohongshu.list](./List/xiaohongshu.list) · [图标](./Icon/Xiaohongshu.png) |
+| `看理想` | DIRECT / HK / Proxies / 地区组 | [vistopia.list](./List/vistopia.list) · [图标](./Icon/Vistopia.png) |
+| `抖音` | DIRECT / HK / Proxies / 地区组 | [douyin.list](./List/douyin.list) · [图标](./Icon/Douyin.png) |
+| `支付宝` | DIRECT / HK / Proxies / 地区组 | [alipay.list](./List/alipay.list) · [图标](./Icon/Alipay.png) |
+| `米家` | DIRECT / HK / Proxies / 地区组 | [mihome.list](./List/mihome.list) · [图标](./Icon/MiHome.png) |
+| `微信读书` | DIRECT / HK / Proxies / 地区组 | [weread.list](./List/weread.list) · [图标](./Icon/WeRead.png) |
+| `中国银行` | DIRECT / HK / Proxies / 地区组 | [boc.list](./List/boc.list) · [图标](./Icon/BOC.png) |
+| `中国农业银行` | DIRECT / HK / Proxies / 地区组 | [abchina.list](./List/abchina.list) · [图标](./Icon/ABCChina.png) |
+| `掌上生活` | DIRECT / HK / Proxies / 地区组 | [cmblife.list](./List/cmblife.list) · [图标](./Icon/CMBLife.png) |
 | `WSJ` | HK / Proxies / 地区组 / DIRECT | 默认 HK |
 | `Economist` | SG / Proxies / HK / JP / TW / US / DIRECT | 默认 SG |
 | `NewYorkTimes` | SG / Proxies / HK / JP / TW / US / DIRECT | 默认 SG |
@@ -175,6 +175,8 @@ HTTPS 文章跳转需启用重写、MITM 并信任 CA 证书。覆盖范围以�
 | `BlockiOSUpdate` | REJECT / DIRECT | 默认 REJECT，更新时选 DIRECT。位于业务组末尾，更新规则优先匹配 |
 
 ### 国内应用直连
+
+[图标源文件](./assets/policy-icons/)采用 144 × 144 的透明画布。使用 `rsvg-convert assets/policy-icons/QQ.svg -o Icon/QQ.png` 可导出对应 PNG。更新时同步调整两端配置中的图标版本号。
 
 12 个应用各有一个选择组，首选 `DIRECT`，每天更新远程规则。微信读书与 QQ 分开匹配，微信沿用 `WeChat`。米家只覆盖智能家居服务，掌上生活采用招商银行信用卡相关域名。
 
